@@ -15,7 +15,7 @@ class child(mother,father):
         print("Mother's name is :",mother_name,"Father's name is :",father_name)
 
 Mother_name = input("Enter mother's name:")
-Mother_age = int(input("Enter mother's age:"))mangu
+Mother_age = int(input("Enter mother's age:"))
 Father_name = input("Enter father's name:")
 Father_age = int(input("Enter father's age:"))
 c = child("Mother_name","Father_name")
